@@ -17,8 +17,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "OMR Scan AI – Apex Academy",
-  description: "AI-Powered OMR Scanning & Instant Result Analysis System",
+  title: "Appmotiv OMR Scan AI",
+  description: "AI-Powered OMR Scanning & Instant Result Analysis System by Appmotiv",
   icons: { icon: "/favicon.ico" },
   // Tell mobile browsers to render at 1024px (desktop width).
   // This prevents the mobile viewport from kicking in and

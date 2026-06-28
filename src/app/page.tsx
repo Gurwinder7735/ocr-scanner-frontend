@@ -254,6 +254,11 @@ export default function WelcomePage() {
           <span>All systems operational</span>
         </div>
         <span className="font-mono">{institution.machineId}</span>
+        <span className="text-slate-300">·</span>
+        <span className="text-slate-400">
+          Powered by{" "}
+          <span className="font-semibold text-blue-500">Appmotiv</span>
+        </span>
       </motion.div>
     </div>
   );

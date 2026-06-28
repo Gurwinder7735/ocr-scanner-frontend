@@ -1,16 +1,16 @@
 // ─── Institution ───────────────────────────────────────────────────────────
 export const institution = {
-  name: "Apex Academy of Science & Technology",
-  shortName: "AAST",
+  name: "Your Coaching Institute",           // replaced by client's name in production
+  shortName: "Appmotiv OMR",
   logo: "/logo.svg",
-  city: "Jaipur",
-  state: "Rajasthan",
+  city: "Mumbai",
+  state: "Maharashtra",
   board: "CBSE / JEE / NEET",
-  established: 2008,
-  contact: "+91-141-2345678",
-  email: "info@apexacademy.edu.in",
-  website: "www.apexacademy.edu.in",
-  machineId: "OMR-KSK-2024-001",
+  established: 2020,
+  contact: "+91-22-40001234",
+  email: "demo@appmotiv.com",
+  website: "appmotiv.com",
+  machineId: "OMR-AMT-2024-001",
   softwareVersion: "v3.4.2",
 };
 
@@ -25,7 +25,7 @@ export const currentResult = {
     photo: null,
     dob: "2007-03-15",
     phone: "+91-9876543210",
-    email: "arjun.sharma@student.aast.edu.in",
+    email: "arjun.sharma@student.demo.in",
     parentName: "Rajesh Sharma",
     address: "42, Vaishali Nagar, Jaipur - 302021",
   },

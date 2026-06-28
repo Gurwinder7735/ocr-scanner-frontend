@@ -298,7 +298,7 @@ export default function SettingsPage() {
                 <Package size={22} className="text-white" />
               </div>
               <div>
-                <p className="font-bold text-slate-900">OMR Scan AI System</p>
+                <p className="font-bold text-slate-900">Appmotiv OMR Scan AI</p>
                 <p className="text-sm text-slate-600 mt-0.5">Version {software.version} · Built {software.buildDate}</p>
               </div>
               <div className="ml-auto flex items-center gap-2 bg-emerald-100 text-emerald-700 text-xs font-semibold px-3 py-1.5 rounded-full">

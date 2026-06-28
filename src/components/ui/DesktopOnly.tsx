@@ -42,7 +42,7 @@ export default function DesktopOnly({ children }: { children: React.ReactNode })
           Desktop Required
         </h1>
         <p className="text-slate-400 text-sm leading-relaxed max-w-xs mb-6">
-          OMR Scan AI is a kiosk and enterprise dashboard application.
+          Appmotiv OMR Scan AI is a kiosk and enterprise dashboard application.
           Please open it on a desktop or laptop with a screen width of at least 1024 px.
         </p>
 
