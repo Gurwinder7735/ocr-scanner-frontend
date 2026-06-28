@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Providers from "./providers";
+import DesktopOnly from "@/components/ui/DesktopOnly";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -19,6 +20,18 @@ export const metadata: Metadata = {
   title: "OMR Scan AI – Apex Academy",
   description: "AI-Powered OMR Scanning & Instant Result Analysis System",
   icons: { icon: "/favicon.ico" },
+  // Tell mobile browsers to render at 1024px (desktop width).
+  // This prevents the mobile viewport from kicking in and
+  // complements the JS DesktopOnly gate.
+  viewport: {
+    width: 1024,
+    initialScale: 1,
+    minimumScale: 1,
+    maximumScale: 1,
+    userScalable: false,
+  },
+  // Prevents search engines from indexing this internal tool
+  robots: { index: false, follow: false },
 };
 
 export default function RootLayout({
@@ -30,7 +43,9 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable}`}
     >
       <body>
-        <Providers>{children}</Providers>
+        <Providers>
+          <DesktopOnly>{children}</DesktopOnly>
+        </Providers>
       </body>
     </html>
   );
